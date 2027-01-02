@@ -19,6 +19,7 @@ permissions: {}
 jobs:
   dependabot:
     uses: raven-actions/.workflows/.github/workflows/__dependabot.yml@main
+    cache-mode: none
     permissions:
       contents: write
       pull-requests: write
